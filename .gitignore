@@ -1,0 +1,78 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# Build outputs
+dist/
+build/
+coverage/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Logs
+logs
+*.log
+pids
+*.pid
+*.seed
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Client (Create React App) specific
+client/node_modules/
+client/build/
+client/.env
+
+# Server specific
+server/node_modules/
+server/.env
+
+# Misc
+*.pem
+*.key
+*.crt
+
+# JetBrains
+.idea/
+
+# Temporary files
+tmp/
+temp/
+
+# Artifacts folder - keep generated docs but ignore local secrets if any
+artifacts/*.env
+artifacts/.env.local
+
+# Windows thumbnail cache files
+ehthumbs.db
+
+# npm cache
+.npm
+
+# MacOS
+.AppleDouble
+.LSOverride
+
+# MacOS Finder metadata
+Icon
+
+# Parcel cache
+.cache/
+
+# VS Code settings backup
+.history/

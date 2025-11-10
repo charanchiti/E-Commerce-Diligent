@@ -1,0 +1,10 @@
+# Template for environment variables
+# Save a copy as .env and replace placeholder values with real secrets.
+# Example:
+# MONGODB_URI=mongodb+srv://user:pass@cluster0.mongodb.net/ecommerce?retryWrites=true&w=majority
+# PORT=5000
+# JWT_SECRET=your_secure_jwt_secret
+
+MONGODB_URI=
+PORT=5000
+JWT_SECRET=

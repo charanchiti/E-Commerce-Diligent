@@ -1,0 +1,136 @@
+# =========================================================
+# 🛒 PROJECT NAME: E-Commerce Application (Full Stack MERN)
+# =========================================================
+# GOAL:
+#   Build a full-stack E-Commerce platform with:
+#     - Product listing and details
+#     - User authentication (register, login, JWT)
+#     - Cart and checkout system
+#     - RESTful APIs (Node + Express + MongoDB)
+#     - Frontend client (React + Vite or CRA)
+#     - Clean folder separation (client / server)
+#     - Proper Artifacts for validation
+
+# =========================================================
+# 📂 PROJECT STRUCTURE
+# =========================================================
+# ecommerce-app/
+# ├── client/                  → React frontend
+# │   ├── src/
+# │   │   ├── components/
+# │   │   ├── pages/
+# │   │   ├── context/
+# │   │   └── App.jsx
+# │   ├── package.json
+# │   └── vite.config.js
+# │
+# └── server/                  → Express backend (MVC)
+#     ├── config/
+#     │   └── db.js
+#     ├── controllers/
+#     │   ├── authController.js
+#     │   └── productController.js
+#     ├── models/
+#     │   ├── User.js
+#     │   └── Product.js
+#     ├── routes/
+#     │   ├── authRoutes.js
+#     │   └── productRoutes.js
+#     ├── middleware/
+#     │   └── authMiddleware.js
+#     ├── server.js
+#     ├── .env
+#     └── package.json
+#
+# =========================================================
+# 🧱 BACKEND REQUIREMENTS (server/)
+# =========================================================
+# - Use Express.js with MVC pattern
+# - Use Mongoose for MongoDB connection
+# - Implement routes:
+#       /api/auth/register
+#       /api/auth/login
+#       /api/products
+#       /api/products/:id
+# - Use JWT authentication for private routes
+# - Create reusable middleware for auth validation
+# - Include .env for secrets (MONGODB_URI, JWT_SECRET, PORT)
+# - Use CORS and dotenv
+# - Include error handling middleware
+# - Add seed script to populate dummy products
+
+# =========================================================
+# 🧩 FRONTEND REQUIREMENTS (client/)
+# =========================================================
+# - Use React with functional components
+# - Routing (react-router-dom) for Home, Login, Register, Product Details, Cart
+# - State management using Context API
+# - Fetch backend APIs using Axios
+# - Maintain authentication state (JWT in localStorage)
+# - Responsive and minimal UI (Tailwind CSS preferred)
+# - Display products, view details, and manage cart
+
+# =========================================================
+# 🧾 ARTIFACTS (MUST BE GENERATED FOR VALIDATION)
+# =========================================================
+# The following artifacts must be auto-generated and stored under `/artifacts` folder.
+# Each artifact must be a valid file that supports validation and documentation.
+#
+# 1️⃣ Software Requirements Specification (SRS)
+#     - Title page, purpose, scope, features
+#     - Functional & non-functional requirements
+#     - System architecture diagram
+#     - User roles and permissions
+#
+# 2️⃣ Software Design Document (SDD)
+#     - High-level architecture (client-server diagram)
+#     - Database schema (ERD)
+#     - API design (endpoints, methods, sample payloads)
+#     - Sequence and class diagrams
+#
+# 3️⃣ Test Cases Document
+#     - Unit tests for backend routes
+#     - API response validation tests
+#     - Integration tests for login and cart
+#
+# 4️⃣ Deployment & Setup Guide
+#     - How to run backend (`npm run dev`)
+#     - How to run frontend (`npm start`)
+#     - How to configure `.env`
+#     - MongoDB setup instructions (local or Atlas)
+#
+# 5️⃣ Final Report (README.md summary)
+#     - Overview of the project
+#     - Tech stack used
+#     - How to test API and frontend
+#     - Future enhancements
+#
+# 6️⃣ prompts.txt (this file)
+#     - The exact AI prompt instructions used to generate the project
+#
+# Directory Example:
+#   /artifacts/
+#     ├── SRS.pdf
+#     ├── SDD.pdf
+#     ├── TestCases.xlsx
+#     ├── DeploymentGuide.md
+#     ├── FinalReport.md
+#     └── prompts.txt
+
+# =========================================================
+# ⚙️ INSTRUCTIONS TO COPILOT
+# =========================================================
+# - Follow this prompts.txt strictly to auto-generate all files.
+# - Maintain proper folder separation: client (frontend) and server (backend).
+# - Use MVC in backend with Express and Mongoose.
+# - Generate and save artifacts under `/artifacts` folder.
+# - After generation, verify:
+#     ✅ Backend runs (npm run dev)
+#     ✅ Frontend runs (npm start)
+#     ✅ .env values loaded correctly
+# - Do not include node_modules or .env in Git commits.
+# - Generate a README.md summarizing architecture and usage.
+
+# =========================================================
+# ✅ END OF PROMPTS
+# =========================================================
